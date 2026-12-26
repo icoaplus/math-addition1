@@ -73,6 +73,20 @@
             border: none; border-radius: 50px; cursor: pointer; box-shadow: 0 4px #000;
         }
         .reset-btn:active { box-shadow: 0 1px #000; transform: translateY(3px); }
+    
+        /* スマホ幅（縦）でも式とブロックが切れないようにする */
+        @media (max-width: 700px) {
+            body { padding-top: 20px; box-sizing: border-box; }
+            .formula-container { gap: 8px; margin-bottom: 28px; font-size: 34px; }
+            .input-box { width: 62px; height: 62px; border-width: 3px; }
+            .container { gap: 3px; padding: 12px; box-sizing: border-box; max-width: 100vw; }
+            .block-unit { width: calc((100vw - 78px) / 10); }
+            .block { width: 100%; height: auto; aspect-ratio: 1; box-sizing: border-box; font-size: 26px; }
+            .num-label-top { height: 28px; font-size: 17px; }
+            .num-label-bottom { height: 28px; font-size: 17px; margin-top: 5px; }
+            .controls { margin-top: 28px; }
+            .reset-btn { padding: 16px 38px; font-size: 20px; }
+        }
     </style>
 </head>
 <body>
