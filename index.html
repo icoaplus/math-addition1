@@ -76,7 +76,8 @@
     
         /* スマホ幅（縦）でも式とブロックが切れないようにする */
         @media (max-width: 700px) {
-            body { padding-top: 20px; box-sizing: border-box; }
+            /* 問題全体（式＋ブロック＋ボタン）を画面の縦中央に置く */
+            body { justify-content: center; padding: 16px 0; box-sizing: border-box; min-height: 100dvh; }
             .formula-container { gap: 8px; margin-bottom: 28px; font-size: 34px; }
             .input-box { width: 62px; height: 62px; border-width: 3px; }
             .container { gap: 3px; padding: 12px; box-sizing: border-box; max-width: 100vw; }
